@@ -1,0 +1,17 @@
+# Secretos y datos personales
+firmware/include/secrets.h
+privado/
+respaldo-sd/
+CLAUDE.local.md
+.env*
+*.pem
+*.key
+
+# Datos capturados
+captura/datos/
+
+# Generados y descargas
+.venv/
+.pio/
+__pycache__/
+imagenes/

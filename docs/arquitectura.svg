@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980" width="1400" height="980" font-family="Inter, Noto Sans, Arial, sans-serif"><title>Componentes del monitoreo de medidores</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b4657"/></marker></defs><rect width="1400" height="980" fill="#fff"/><text x="40" y="52" font-size="32" font-weight="700" fill="#1b2430" text-anchor="start">Monitoreo de medidores: componentes</text>
+<rect x="40" y="80" width="1320" height="520" rx="16" fill="#f5f7fa" stroke="#c3cad5" stroke-width="2"/>
+<text x="64" y="116" font-size="22" font-weight="700" fill="#1b2430" text-anchor="start">Casa (red local)</text>
+<rect x="70" y="170" width="230" height="130" rx="10" fill="#ffffff" stroke="#3b4657" stroke-width="2.5"/>
+<text x="185.0" y="220.0" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle">Medidor de luz</text>
+<text x="185.0" y="244.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">Xtreme DDS5558</text>
+<text x="185.0" y="266.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">pulso: 3200 por kWh</text>
+<rect x="430" y="140" width="310" height="200" rx="12" fill="#fff" stroke="#3b4657" stroke-width="2.5"/>
+<text x="585" y="170" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle">ESP32-CAM</text>
+<rect x="450" y="186" width="270" height="60" rx="10" fill="#fff3d6" stroke="#a86b00" stroke-width="2.5"/>
+<text x="585.0" y="223.0" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle">Cámara OV3660</text>
+<rect x="450" y="262" width="270" height="60" rx="10" fill="#fff3d6" stroke="#a86b00" stroke-width="2.5"/>
+<text x="585.0" y="288.0" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle">Servidor web</text>
+<text x="585.0" y="312.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">entrega /foto.jpg</text>
+<rect x="910" y="140" width="420" height="440" rx="12" fill="#fff" stroke="#3b4657" stroke-width="2.5"/>
+<text x="1120" y="170" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle">Raspberry Pi 4 (medidores)</text>
+<rect x="935" y="190" width="370" height="76" rx="10" fill="#fff3d6" stroke="#a86b00" stroke-width="2.5"/>
+<text x="1120.0" y="224.0" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle">Programa de captura</text>
+<text x="1120.0" y="248.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">capturar.py, 24 horas</text>
+<rect x="935" y="298" width="370" height="76" rx="10" fill="#fff3d6" stroke="#a86b00" stroke-width="2.5"/>
+<text x="1120.0" y="332.0" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle">Almacenamiento</text>
+<text x="1120.0" y="356.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">fotos + registro.csv</text>
+<rect x="935" y="406" width="370" height="60" rx="10" fill="#ffffff" stroke="#7a8290" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="1120.0" y="443.0" font-size="18" font-weight="700" fill="#1b2430" text-anchor="middle">Lector de números → SQLite</text>
+<rect x="935" y="498" width="370" height="66" rx="10" fill="#e3f4ea" stroke="#1f7a45" stroke-width="2.5"/>
+<text x="1120.0" y="527.0" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle">Acceso remoto</text>
+<text x="1120.0" y="551.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">SSH + Tailscale</text>
+<rect x="70" y="430" width="230" height="100" rx="10" fill="#ffffff" stroke="#7a8290" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="185.0" y="476.0" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle">Sensor de luz LDR</text>
+<text x="185.0" y="500.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">cuenta los pulsos</text>
+<rect x="630" y="440" width="190" height="100" rx="10" fill="#fff3d6" stroke="#a86b00" stroke-width="2.5"/>
+<text x="725.0" y="486.0" font-size="19" font-weight="700" fill="#1b2430" text-anchor="middle">Router Wi-Fi</text>
+<text x="725.0" y="510.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">2.4 y 5 GHz</text>
+<polyline points="300,235 424,235" fill="none" stroke="#3b4657" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="364" y="223" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle">imagen</text>
+<polyline points="935,228 830,228 830,292 726,292" fill="none" stroke="#3b4657" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="832" y="214" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle">pide 1 foto/min</text>
+<text x="822" y="316" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle">HTTP</text>
+<polyline points="1120,266 1120,292" fill="none" stroke="#3b4657" stroke-width="2.5" marker-end="url(#a)"/>
+<polyline points="1120,374 1120,400" fill="none" stroke="#3b4657" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<polyline points="185,300 185,424" fill="none" stroke="#3b4657" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<text x="196" y="370" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start">LED PULSE</text>
+<polyline points="300,480 510,480 510,346" fill="none" stroke="#3b4657" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<text x="400" y="468" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle">GPIO13</text>
+<polyline points="680,346 680,434" fill="none" stroke="#3b4657" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="692" y="393" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start">solo 2.4 GHz</text>
+<polyline points="826,520 929,520" fill="none" stroke="#3b4657" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="864" y="480" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle">Wi-Fi</text>
+<text x="864" y="500" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle">o cable</text>
+<rect x="40" y="640" width="1320" height="260" rx="16" fill="#eef3fb" stroke="#c3cad5" stroke-width="2"/>
+<text x="64" y="676" font-size="22" font-weight="700" fill="#1b2430" text-anchor="start">Acceso desde cualquier lugar</text>
+<rect x="70" y="715" width="330" height="150" rx="10" fill="#e3f4ea" stroke="#1f7a45" stroke-width="2.5"/>
+<text x="235.0" y="775.0" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle">Celular</text>
+<text x="235.0" y="799.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">Tailscale + Termius</text>
+<text x="235.0" y="821.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">ver y dar órdenes</text>
+<rect x="560" y="725" width="330" height="130" rx="10" fill="#e3f4ea" stroke="#1f7a45" stroke-width="2.5"/>
+<text x="725.0" y="775.0" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle">Tailscale</text>
+<text x="725.0" y="799.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">VPN privada y cifrada</text>
+<text x="725.0" y="821.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">no guarda las fotos</text>
+<rect x="1000" y="715" width="330" height="150" rx="10" fill="#e3f4ea" stroke="#1f7a45" stroke-width="2.5"/>
+<text x="1165.0" y="775.0" font-size="21" font-weight="700" fill="#1b2430" text-anchor="middle">Portátil Linux</text>
+<text x="1165.0" y="799.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">Claude Code + PlatformIO</text>
+<text x="1165.0" y="821.0" font-size="17" font-weight="400" fill="#3b4657" text-anchor="middle">programar y administrar</text>
+<polyline points="725,546 725,719" fill="none" stroke="#3b4657" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="738" y="625" font-size="16" font-weight="400" fill="#1b2430" text-anchor="start">internet</text>
+<polyline points="406,790 554,790" fill="none" stroke="#3b4657" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="480" y="778" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle">VPN</text>
+<polyline points="896,790 994,790" fill="none" stroke="#3b4657" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="945" y="778" font-size="16" font-weight="400" fill="#1b2430" text-anchor="middle">VPN</text>
+<rect x="40" y="930" width="34" height="24" rx="5" fill="#e3f4ea" stroke="#1f7a45" stroke-width="2.5"/>
+<text x="84" y="948" font-size="18" font-weight="400" fill="#1b2430" text-anchor="start">Probado</text>
+<rect x="210" y="930" width="34" height="24" rx="5" fill="#fff3d6" stroke="#a86b00" stroke-width="2.5"/>
+<text x="254" y="948" font-size="18" font-weight="400" fill="#1b2430" text-anchor="start">Listo, falta probar en el sitio</text>
+<rect x="560" y="930" width="34" height="24" rx="5" fill="#ffffff" stroke="#7a8290" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="604" y="948" font-size="18" font-weight="400" fill="#1b2430" text-anchor="start">Para después</text>
+<rect x="770" y="930" width="34" height="24" rx="5" fill="#ffffff" stroke="#3b4657" stroke-width="2.5"/>
+<text x="814" y="948" font-size="18" font-weight="400" fill="#1b2430" text-anchor="start">Equipo existente</text></svg>

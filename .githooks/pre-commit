@@ -1,0 +1,14 @@
+#!/bin/bash
+# Impide confirmar archivos privados o textos listados en privado/patrones.txt (uno por linea).
+cd "$(git rev-parse --show-toplevel)" || exit 1
+malo=0
+if git diff --cached --name-only --diff-filter=ACMR | grep -E '(^|/)(secrets\.h|CLAUDE\.local\.md|\.env[^/]*)$|^(privado|respaldo-sd|captura/datos)/|\.(pem|key)$'; then
+  echo "^ Archivo privado: no se puede publicar."; malo=1
+fi
+if git grep --cached -nIE -e 'BEGIN [A-Z ]*PRIVATE KEY' -e 'tskey-[a-z]+-' -e 'gh[pousr]_[A-Za-z0-9]{30,}' -- ':!.githooks'; then
+  echo "^ Parece una clave."; malo=1
+fi
+if [ -s privado/patrones.txt ] && git grep --cached -nIiF -f privado/patrones.txt; then
+  echo "^ Dato personal."; malo=1
+fi
+exit $malo
