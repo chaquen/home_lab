@@ -65,3 +65,7 @@ Si vas a contribuir, activa el bloqueo de secretos:
 ```bash
 git config core.hooksPath .githooks
 ```
+
+## Licencia
+
+[MIT](LICENSE)
