@@ -4,12 +4,12 @@
 
 El diagrama se genera con `python3 docs/diagrama.py docs/arquitectura.svg`.
 
-Estado al 30 de diciembre de 2026.
+Estado al 2 de enero de 2027.
 
 | Componente | Qué hace | Estado |
 |---|---|---|
 | Medidor DDS5558 | Muestra el consumo acumulado en kWh. No se abre ni se modifica. | Existente |
-| ESP32-CAM | Fotografía el medidor y entrega la foto por HTTP. Solo usa Wi-Fi de 2.4 GHz. | Programa compilado, falta probarlo en la placa |
+| ESP32-CAM | Fotografía el medidor y entrega la foto por HTTP. Solo usa Wi-Fi de 2.4 GHz. | Entrega fotos por Wi-Fi; falta probarla frente al medidor |
 | Programa de captura (`capturar.py`) | Desde la Raspberry pide una foto por minuto y anota también los fallos. | Probado con una cámara simulada |
 | Almacenamiento | Guarda las fotos y `registro.csv` en la tarjeta de la Raspberry. | Probado con una cámara simulada |
 | Router Wi-Fi | Une la cámara y la Raspberry, y da salida a internet. | Falta probarlo en el sitio |
